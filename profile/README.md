@@ -67,6 +67,7 @@ A six-paper, peer-reviewed series. Every paper ships with open-source reference 
 
 ## 🛠️ Tools you can use today
 
+- **[Release Readiness Agent: Shipping with Evidence](https://k11-software-solutions.github.io/k11techlab-qa-manual/)**: the free manual for the K11 QA MCP servers and release gate, from the first AI-written test to a release decision you can defend (PDF edition available).
 - **[LLM Assurance Toolkit](https://github.com/K11-Software-Solutions/k11techlab-llm-assurance-toolkit)**: 41 OWASP LLM Top 10 probes, a CI quality gate, audit-ready HTML reports, an LLM judge, and an MCP server for agent-driven red-teaming.
 - **[LLM Eval Agent](https://github.com/K11-Software-Solutions/llm-eval-agent-app)**: a GitHub App that posts bias, fairness and robustness scorecards as Check Runs on every pull request.
 - **[Microservice QA System](https://github.com/K11-Software-Solutions/k11techlab-microservice-qa-system)**: catches breaking API contract changes at PR time (100% precision and recall across 74 real pull requests).
